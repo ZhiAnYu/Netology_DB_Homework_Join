@@ -18,3 +18,20 @@ select title, length from netology.films
 where length >= (
 select avg(length) from netology.films
 );
+
+select count  (length) from netology.films;
+
+select rating, count (*), avg(length) from netology.films  
+group by rating;
+
+select rating from netology.films
+where release_year = 2024;
+
+select rating, count (*), avg(length) from netology.films  
+where rating = 9
+group by rating;
+
+select rating, count (*), avg(length) from netology.films  
+group by rating
+having count(*)>1;
+
